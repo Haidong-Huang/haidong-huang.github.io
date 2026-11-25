@@ -127,7 +127,7 @@ def papers_html(papers, prefix, home=True):
 
 def institutions_html(items, prefix, research=False):
     rows = []
-    dimensions = {'polyu logo.webp': (500, 500), 'nottingham.png': (960, 389), 'hkust-new.png': (256, 256), 'eit logo.png': (1821, 1141), 'Carnegie_Mellon_University_Logo_full.png': (5000, 5000)}
+    dimensions = {'polyu logo.webp': (500, 500), 'nottingham.png': (960, 389), 'hkust-new.png': (256, 256), 'eit logo.png': (1821, 1141), 'cmu.png': (256, 256)}
     for item in items:
         width, height = dimensions[Path(item['logo']).name]
         details = []
