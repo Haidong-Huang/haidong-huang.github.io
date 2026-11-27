@@ -256,6 +256,5 @@ body:has(.figure-dialog[open]) { overflow: hidden; }
   .page-section { margin-top: 24px; }
   .paper-row { break-inside: avoid; }
   .institution-row { break-inside: avoid; box-shadow: none; }
-  .paper-row[hidden] { display: grid !important; }
   a { color: inherit; }
 }

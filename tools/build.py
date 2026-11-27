@@ -81,7 +81,7 @@ def author_html(author, project_leader=False, profile_url=None):
     return label + (f'<sup>{text(marks)}</sup>' if marks else '')
 
 
-def paper_html(paper, prefix, rank):
+def paper_html(paper, prefix, rank, hidden=False):
     number = paper['cv_order']
     title = text(paper['title'])
     authors = ', '.join(author_html(author, paper.get('role') == 'Project Leader', paper.get('author_links', {}).get(author.rstrip('*#'))) for author in paper['authors'])
@@ -100,7 +100,7 @@ def paper_html(paper, prefix, rank):
         links.append(link(label, url))
     resources = '<div class="paper-links-group">' + ''.join(links) + '</div>' if links else ''
     selected = str(paper.get('selected', False)).lower()
-    return f'''<article id="publication-{number}" class="paper-row {'highlight-paper' if paper.get('selected') else ''}" data-highlight="{selected}" data-selected-order="{paper.get('selected_order', 100 + rank)}" data-all-order="{rank}" aria-labelledby="publication-{number}-title">
+    return f'''<article id="publication-{number}" class="paper-row {'highlight-paper' if paper.get('selected') else ''}" data-highlight="{selected}" data-selected-order="{paper.get('selected_order', 100 + rank)}" data-all-order="{rank}" aria-labelledby="publication-{number}-title"{' hidden' if hidden else ''}>
       <a class="paper-figure" href="{asset(paper['cover'], prefix)}" data-figure data-caption="{title}" aria-label="Enlarge figure for {title}"><img src="{asset(paper['cover'], prefix)}" alt="Overview figure for {title}" width="{paper['cover_width']}" height="{paper['cover_height']}" loading="lazy" decoding="async"></a>
       <div class="paper-content">
         <h3 class="papertitle" id="publication-{number}-title">{title}{role}</h3>
@@ -114,10 +114,14 @@ def paper_html(paper, prefix, rank):
 
 def papers_html(papers, prefix, home=True):
     ordered = sorted(papers, key=lambda p: (p.get('display_order', 1), -p['cv_order']))
-    rows = ''.join(paper_html(p, prefix, i) for i, p in enumerate(ordered))
-    button = '<button class="research-toggle" id="research-toggle" type="button" aria-controls="research-papers" aria-expanded="true" hidden>All Research Papers</button>' if home else ''
+    ranked = list(enumerate(ordered))
+    if home:
+        ranked.sort(key=lambda item: item[1].get('selected_order', 100 + item[0]))
+    rows = ''.join(paper_html(p, prefix, i, hidden=home and not p.get('selected')) for i, p in ranked)
+    heading = 'Selected Publications &amp; Manuscripts' if home else 'Publications &amp; Manuscripts'
+    button = '<button class="research-toggle" id="research-toggle" type="button" aria-controls="research-papers" aria-expanded="false" hidden>All Research Papers</button>' if home else ''
     return f'''<section id="research" class="page-section research-section" data-nav-section data-nav-label="Publications" tabindex="-1">
-      <header class="section-heading research-heading"><h2 class="section-title" id="research-heading">Publications &amp; Manuscripts</h2>{button}</header>
+      <header class="section-heading research-heading"><h2 class="section-title" id="research-heading">{heading}</h2>{button}</header>
       <p class="paper-meta-note"><span>* Equal contribution</span><span>† Corresponding author</span><span>‡ Project Leader</span></p>
       <p class="sr-only" id="research-status" role="status" aria-live="polite"></p>
       <div id="research-papers">{rows}</div>

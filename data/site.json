@@ -191,7 +191,7 @@
       "title": "Joint-Angle Invariance of Jacobian-Based Performance Indices for Serial Robotic Manipulators",
       "cv_order": 2,
       "year": 2026,
-      "selected": false,
+      "selected": true,
       "pub_pre": "Accepted by ",
       "pub": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
       "pub_date": "2026",
@@ -208,7 +208,8 @@
         "Haidong Huang",
         "Jiahu Qin",
         "Xiaocong Li#"
-      ]
+      ],
+      "selected_order": 3
     },
     {
       "title": "Preserving Operator Intent Under Actuation Constraints: Teleoperation of Manipulators with Coupled Transmissions",
@@ -259,13 +260,13 @@
         "Lei Zhang",
         "Xiaocong Li#"
       ],
-      "selected_order": 6
+      "selected_order": 4
     },
     {
       "title": "Identifiability and Active Confirmation of Contact Mobility Transitions",
       "cv_order": 11,
       "year": 2027,
-      "selected": true,
+      "selected": false,
       "pub_pre": "Submitted to ",
       "pub": "IEEE International Conference on Robotics and Automation (ICRA)",
       "pub_date": "2027",
@@ -282,7 +283,6 @@
         "Yuji Yamakawa#"
       ],
       "pub_note_badge": "Oral Presentation",
-      "selected_order": 7,
       "pub_note_url": "https://sites.google.com/view/rss26-geometry/home",
       "pub_note_emphasis": true
     },
@@ -308,13 +308,13 @@
         "Jun Ma#",
         "Xiaocong Li#"
       ],
-      "selected_order": 4
+      "selected_order": 1
     },
     {
       "title": "MetaWorld-X: Semantic-Prior Expert Orchestration with Training-Time Latent Model-Based Improvement",
       "cv_order": 6,
       "year": 2027,
-      "selected": true,
+      "selected": false,
       "pub_pre": "Submitted to ",
       "pub": "IEEE International Conference on Robotics and Automation (ICRA)",
       "pub_date": "2027",
@@ -334,8 +334,7 @@
         "Arash Ajoudani",
         "Jianwei Zhang",
         "Lei Zhang"
-      ],
-      "selected_order": 5
+      ]
     },
     {
       "title": "TA-SmolVLA: Tactile Tokens from Dense Force Fields for Contact-Rich Insertion",
@@ -408,7 +407,7 @@
       "cover_width": 1626,
       "cover_height": 843,
       "selected": true,
-      "selected_order": 1,
+      "selected_order": 2,
       "pub_pre": "Submitted to ",
       "pub": "The Fifteenth International Conference on Learning Representations (ICLR)",
       "pub_date": "2027",
@@ -430,8 +429,7 @@
       "abstract": "T-FRAME combines physics-supervised prediction of action-conditioned contact consequences with uncertainty-aware, video-guided preference learning to train a recurrent tactile policy for reliable, efficient dexterous fastening through repeated contact renewal without online search.",
       "cover_width": 1681,
       "cover_height": 528,
-      "selected": true,
-      "selected_order": 2,
+      "selected": false,
       "pub_pre": "Submitted to ",
       "pub": "The Fifteenth International Conference on Learning Representations (ICLR)",
       "pub_date": "2027",
@@ -441,8 +439,7 @@
       "title": "CompoHOI: Physics-Routed Skill–Object Recomposition for Generalizable Human–Object Interaction",
       "cv_order": 14,
       "year": 2027,
-      "selected": true,
-      "selected_order": 8,
+      "selected": false,
       "pub_pre": "Submitted to ",
       "pub": "IEEE International Conference on Computer Vision (ICCV)",
       "pub_date": "2027",
