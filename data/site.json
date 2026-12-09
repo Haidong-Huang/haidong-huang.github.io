@@ -263,6 +263,26 @@
       "selected_order": 4
     },
     {
+      "title": "Toccata: Scaling Dexterous Hand–Object Tracking with Physics Simulation Gradients",
+      "cv_order": 15,
+      "selected": true,
+      "selected_order": 5,
+      "cover": "/assets/images/covers/Toccata.png",
+      "cover_width": 2499,
+      "cover_height": 955,
+      "abstract": "Toccata smooths contact via an object-conditioned world model and pre-contact SDF guidance to backpropagate usable physics gradients, bypassing compute-heavy model-free RL in dexterous hand-object tracking.",
+      "authors": [
+        "Tianhao Zang*",
+        "Pengfei Zhou*",
+        "Haidong Huang*",
+        "Hanyu Zhou",
+        "Haoyuan Chen",
+        "Hexin Wang",
+        "Shixuan Chen",
+        "Wei Zhang"
+      ]
+    },
+    {
       "title": "Identifiability and Active Confirmation of Contact Mobility Transitions",
       "cv_order": 11,
       "year": 2027,
