@@ -86,24 +86,6 @@
       {
         "name": "Freshman Entrance Scholarship, Top Gaokao-Scoring Incoming Students",
         "date": 2024
-      },
-      {
-        "name": "First Prize in Anhui Province, Chinese Physics Olympiad (CPhO)",
-        "date": 2023,
-        "link_text": "Chinese Physics Olympiad (CPhO)",
-        "url": "https://cpho.pku.edu.cn/"
-      },
-      {
-        "name": "Second Prize in Anhui Province, Chinese Physics Olympiad (CPhO)",
-        "date": 2022,
-        "link_text": "Chinese Physics Olympiad (CPhO)",
-        "url": "https://cpho.pku.edu.cn/"
-      },
-      {
-        "name": "Second Prize in Anhui Province, Chinese Chemistry Olympiad (CChO)",
-        "date": 2022,
-        "link_text": "Chemistry Olympiad",
-        "url": "https://www.chemsoc.org.cn/home.html"
       }
     ],
     "academic_services": [
@@ -526,13 +508,6 @@
       "month_key": "2024-09",
       "title": "Starting undergraduate life at the <a href=\"https://www.nottingham.ac.uk/\" target=\"_blank\" rel=\"noopener noreferrer\">University of Nottingham</a>!",
       "emoji": "🎓"
-    },
-    {
-      "year": 2023,
-      "month": "Sep",
-      "month_key": "2023-09",
-      "title": "I am deeply honored to have won a provincial first-prize in the 40th Chinese Physics Olympiad (CPhO), an achievement that brings a perfect conclusion to my three-year journey in the Physics Olympiad.",
-      "emoji": "🎖️"
     }
   ]
 }
