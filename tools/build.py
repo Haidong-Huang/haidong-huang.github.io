@@ -70,21 +70,30 @@ def news_html(news):
     return section('news', 'News', '<ul class="news-list">' + ''.join(rows) + '</ul>', 'news-section')
 
 
-def author_html(author, project_leader=False, profile_url=None):
+def author_html(author, paper):
     name = author.rstrip('*#')
     marks = author[len(name):].replace('#', '†')
-    if project_leader and name == 'Haidong Huang':
+    if paper.get('role') == 'Project Leader' and name == 'Haidong Huang':
         marks += '‡'
+    affiliation = paper.get('author_affiliations', {}).get(name)
+    if affiliation:
+        marks = affiliation + (',' + marks if marks else '')
     label = f'<span class="author-self">{text(name)}</span>' if name == 'Haidong Huang' else text(name)
+    profile_url = paper.get('author_links', {}).get(name)
     if profile_url:
         label = f'<a href="{text(profile_url)}" target="_blank" rel="noopener noreferrer">{label}</a>'
-    return label + (f'<sup>{text(marks)}</sup>' if marks else '')
+    if marks:
+        label += f'<sup>{text(marks)}</sup>'
+    return f'<span class="author-entry">{label}</span>' if affiliation else label
 
 
 def paper_html(paper, prefix, rank, hidden=False):
     number = paper['cv_order']
     title = text(paper['title'])
-    authors = ', '.join(author_html(author, paper.get('role') == 'Project Leader', paper.get('author_links', {}).get(author.rstrip('*#'))) for author in paper['authors'])
+    byline = [author_html(author, paper) for author in paper['authors']]
+    if paper.get('author_affiliations') and len(byline) > 1:
+        byline[-1] = 'and&nbsp;' + byline[-1]
+    authors = ', '.join(byline)
     role = f' <span class="paper-role">({text(paper["role"])})</span>' if paper.get('role') else ''
     badge = re.sub(r'<[^>]+>', '', paper.get('pub_last', ''))
     badge = f'<span class="paper-badge">{text(badge)}</span>' if badge else ''

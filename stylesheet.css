@@ -105,6 +105,8 @@ sup { font-size: .72em; line-height: 0; }
 .papertitle { margin: 0 0 6px; color: var(--link-color); font-size: 18px; line-height: 1.45; font-weight: 650; }
 .paper-role { color: #8a622e; font-size: 13px; font-weight: 550; white-space: nowrap; }
 .authors { color: var(--text-secondary); font-size: 14px; line-height: 1.65; }
+.authors:has(.author-entry) { text-wrap: balance; }
+.author-entry { white-space: nowrap; }
 .author-self { font-weight: 650; color: var(--text-primary); text-decoration: underline; text-decoration-color: #bfb0ca; text-underline-offset: 3px; }
 .venue-full { margin-top: 5px; color: var(--text-secondary); font-size: 14px; font-style: italic; line-height: 1.6; }
 .paper-badge { display: inline-block; margin-left: 4px; padding: 1px 7px; border-radius: 3px; color: #32624b; background: #eaf3ed; font-size: 11.5px; font-weight: 600; font-style: normal; white-space: nowrap; }

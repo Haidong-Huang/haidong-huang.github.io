@@ -242,13 +242,17 @@
         "Lei Zhang",
         "Xiaocong Li#"
       ],
-      "selected_order": 4
+      "selected_order": 5
     },
     {
       "title": "Toccata: Scaling Dexterous Hand–Object Tracking with Physics Simulation Gradients",
       "cv_order": 15,
+      "year": 2027,
       "selected": true,
-      "selected_order": 5,
+      "selected_order": 2,
+      "pub_pre": "Submitted to ",
+      "pub": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+      "pub_date": "2027",
       "cover": "/assets/images/covers/Toccata.png",
       "cover_width": 2499,
       "cover_height": 955,
@@ -258,11 +262,27 @@
         "Pengfei Zhou*",
         "Hanyu Zhou",
         "Haidong Huang",
+        "Heng Zhang",
         "Haoyuan Chen",
         "Hexin Wang",
         "Shixuan Chen",
-        "Wei Zhang"
-      ]
+        "Chengtai Li",
+        "Ding Zhao#",
+        "Wei Zhang#"
+      ],
+      "author_affiliations": {
+        "Tianhao Zang": "1",
+        "Pengfei Zhou": "2,3",
+        "Hanyu Zhou": "2",
+        "Haidong Huang": "4,5",
+        "Heng Zhang": "5",
+        "Haoyuan Chen": "3",
+        "Hexin Wang": "3",
+        "Shixuan Chen": "6",
+        "Chengtai Li": "6",
+        "Ding Zhao": "5",
+        "Wei Zhang": "6"
+      }
     },
     {
       "title": "Identifiability and Active Confirmation of Contact Mobility Transitions",
@@ -292,9 +312,10 @@
       "title": "GeoPreserve: Preserving Action-Relevant Geometry in 3D Diffusion Policies for Long-Horizon Manipulation",
       "cv_order": 7,
       "year": 2027,
-      "selected": false,
+      "selected": true,
+      "selected_order": 4,
       "pub_pre": "Submitted to ",
-      "pub": "AAAI Conference on Artificial Intelligence (AAAI)",
+      "pub": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
       "pub_date": "2027",
       "cover": "/assets/images/covers/geopreserve.png",
       "cover_width": 997,
@@ -336,7 +357,7 @@
         "Jianwei Zhang",
         "Lei Zhang"
       ],
-      "selected_order": 2
+      "selected_order": 3
     },
     {
       "title": "TA-SmolVLA: Tactile Tokens from Dense Force Fields for Contact-Rich Insertion",
@@ -408,8 +429,7 @@
       "abstract": "ActAtlas learns adaptive execution anchors and their directed transitions from demonstrations to condition a shared diffusion policy, distinguishing similar-looking states at different task stages and improving long-horizon manipulation.",
       "cover_width": 1626,
       "cover_height": 843,
-      "selected": true,
-      "selected_order": 3,
+      "selected": false,
       "pub_pre": "Submitted to ",
       "pub": "The Fifteenth International Conference on Learning Representations (ICLR)",
       "pub_date": "2027",
@@ -439,6 +459,13 @@
     }
   ],
   "news": [
+    {
+      "year": 2026,
+      "month": "Dec",
+      "month_key": "2026-12",
+      "emoji": "🌟",
+      "title": "We have released Toccata—the first work in the field of dexterous hand-object tracking. You can find more information at <a href=\"https://toccata-dex.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">toccata-dex.github.io</a>!"
+    },
     {
       "year": 2026,
       "month": "Sep",
