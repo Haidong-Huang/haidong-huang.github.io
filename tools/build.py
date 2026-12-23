@@ -75,23 +75,20 @@ def author_html(author, paper):
     marks = author[len(name):].replace('#', '†')
     if paper.get('role') == 'Project Leader' and name == 'Haidong Huang':
         marks += '‡'
-    affiliation = paper.get('author_affiliations', {}).get(name)
-    if affiliation:
-        marks = affiliation + (',' + marks if marks else '')
     label = f'<span class="author-self">{text(name)}</span>' if name == 'Haidong Huang' else text(name)
     profile_url = paper.get('author_links', {}).get(name)
     if profile_url:
         label = f'<a href="{text(profile_url)}" target="_blank" rel="noopener noreferrer">{label}</a>'
     if marks:
         label += f'<sup>{text(marks)}</sup>'
-    return f'<span class="author-entry">{label}</span>' if affiliation else label
+    return f'<span class="author-entry">{label}</span>' if paper.get('balanced_byline') else label
 
 
 def paper_html(paper, prefix, rank, hidden=False):
     number = paper['cv_order']
     title = text(paper['title'])
     byline = [author_html(author, paper) for author in paper['authors']]
-    if paper.get('author_affiliations') and len(byline) > 1:
+    if paper.get('balanced_byline') and len(byline) > 1:
         byline[-1] = 'and&nbsp;' + byline[-1]
     authors = ', '.join(byline)
     role = f' <span class="paper-role">({text(paper["role"])})</span>' if paper.get('role') else ''

@@ -270,19 +270,7 @@
         "Ding Zhao#",
         "Wei Zhang#"
       ],
-      "author_affiliations": {
-        "Tianhao Zang": "1",
-        "Pengfei Zhou": "2,3",
-        "Hanyu Zhou": "2",
-        "Haidong Huang": "4,5",
-        "Heng Zhang": "5",
-        "Haoyuan Chen": "3",
-        "Hexin Wang": "3",
-        "Shixuan Chen": "6",
-        "Chengtai Li": "6",
-        "Ding Zhao": "5",
-        "Wei Zhang": "6"
-      }
+      "balanced_byline": true
     },
     {
       "title": "Identifiability and Active Confirmation of Contact Mobility Transitions",
@@ -464,7 +452,7 @@
       "month": "Dec",
       "month_key": "2026-12",
       "emoji": "🌟",
-      "title": "We have released Toccata—the first work in the field of dexterous hand-object tracking. You can find more information at <a href=\"https://toccata-dex.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">toccata-dex.github.io</a>!"
+      "title": "We have released Toccata—my first piece of work in the field of dexterous hand-object tracking. You can find more information at <a href=\"https://toccata-dex.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">toccata-dex.github.io</a>!"
     },
     {
       "year": 2026,
