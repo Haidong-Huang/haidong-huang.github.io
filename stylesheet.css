@@ -132,7 +132,7 @@ sup { font-size: .72em; line-height: 0; }
 .institution-row { display: grid; grid-template-columns: 156px minmax(0, 1fr); align-items: center; gap: 22px; min-height: 124px; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-radius: 5px; box-shadow: 0 1px 3px #25213308; }
 .institution-logo { width: 156px; height: 76px; display: flex; align-items: center; justify-content: center; }
 .institution-logo img { width: 100%; height: 100%; object-fit: contain; }
-#experience .institution-logo img[src$="NYU.png"] { height: 120%; }
+#experience .institution-logo img[src$="NYU.png"] { width: auto; height: 145%; }
 /* Fill the logo column with the CMU wordmark by cropping its blank margins. */
 #experience .institution-logo img[src$="cmu logo.png"] { object-fit: cover; }
 #experience .institution-logo img[src$="hkust-new.png"] { height: 130%; }
