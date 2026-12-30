@@ -82,18 +82,6 @@
         "advisor_url": "https://personal.hkust-gz.edu.cn/junma/people-page.html",
         "topics": "Dexterous manipulation; robot manipulation",
         "date": "Jun. 2026 - Oct. 2026"
-      },
-      {
-        "name": "Eastern Institute of Technology, Ningbo (EIT)",
-        "logo": "/assets/images/badges/eit logo.png",
-        "url": "https://www.eitech.edu.cn/",
-        "position": "Undergraduate Researcher",
-        "dept": "Robot Learning and Control Lab",
-        "dept_url": "https://sites.google.com/view/xiaocong-li/open-positions",
-        "advisor": "Xiaocong Li",
-        "advisor_url": "https://sites.google.com/view/xiaocong-li/about",
-        "topics": "Robot manipulation; embodied AI; control",
-        "date": "Apr. 2025 - Present"
       }
     ],
     "awards": [
@@ -438,7 +426,7 @@
       "month": "Dec",
       "month_key": "2026-12",
       "emoji": "🤖",
-      "title": "I am honored to join the Courant Institute at New York University (NYU) as a research intern, where I will be conducting research on agentic robotics and dexterous manipulation under the supervision of Prof. Hao Su!"
+      "title": "I am honored to join the <a href=\"https://courant.nyu.edu/dynamic/\" target=\"_blank\" rel=\"noopener noreferrer\">Courant Institute</a> at <a href=\"https://www.nyu.edu/\" target=\"_blank\" rel=\"noopener noreferrer\">New York University (NYU)</a> as a research intern, where I will be conducting research on agentic robotics and dexterous manipulation under the supervision of <a href=\"https://courant.nyu.edu/dynamic/people/profiles/su-hao/\" target=\"_blank\" rel=\"noopener noreferrer\">Prof. Hao Su</a>!"
     },
     {
       "year": 2026,
