@@ -11,7 +11,7 @@
     "portrait_url": "/assets/images/photos/haidong-huang.jpg",
     "favicon_url": "/assets/images/favicon.svg",
     "short_bio_text_justify": false,
-    "short_bio": "<h6>About Me</h6> <p>\n  Hi, I'm Haidong <span role=\"img\" aria-label=\"waving hand\">👋</span>!\n  You can call me Andrew. I love robots and am dedicated to integrating them safely and reliably into our lives.\n</p> <p>\n  I am a junior (third-year) undergraduate at the\n  <a href=\"https://www.nottingham.ac.uk/\" target=\"_blank\" rel=\"noopener noreferrer\">University of Nottingham</a>, pursuing a Bachelor of Engineering (Honours) degree.\n  I am currently collaborating with the <a href=\"https://safeai-lab.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">SafeAI Lab</a> at <a href=\"https://www.cmu.edu/\" target=\"_blank\" rel=\"noopener noreferrer\">Carnegie Mellon University (CMU)</a> on compositional robot learning, mentored by <a href=\"https://alfredo-pearson.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Heng Zhang</a> and advised by <a href=\"https://www.meche.engineering.cmu.edu/directory/bios/zhao-ding.html\" target=\"_blank\" rel=\"noopener noreferrer\">Prof. Ding Zhao</a>.\n  Prior to this, I was a visiting student in the\n  <a href=\"https://www.polyu.edu.hk/fcms/\" target=\"_blank\" rel=\"noopener noreferrer\">Faculty of Computer and Mathematical Sciences</a> at <a href=\"https://www.polyu.edu.hk/tc/\" target=\"_blank\" rel=\"noopener noreferrer\">The Hong Kong Polytechnic University (PolyU)</a>, advised by <a href=\"https://scholar.google.com.hk/citations?user=e8io0fYAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">Prof. Chenguang (Charlie) Yang</a>\n  (IEEE Fellow).\n</p> <p>\n  I spent a wonderful summer at <a href=\"https://hkust.edu.hk/\" target=\"_blank\" rel=\"noopener noreferrer\">The Hong Kong University of Science and Technology (HKUST)</a>, where\n  <a href=\"https://personal.hkust-gz.edu.cn/junma/people-page.html\" target=\"_blank\" rel=\"noopener noreferrer\">Prof.&nbsp;Jun&nbsp;Ma</a> supervised my work in the <a href=\"https://personal.hkust-gz.edu.cn/junma/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">Robot Motion Planning and Control Lab</a>.\n  <span class=\"internship-bio\">As a Research Intern in the\n  <a href=\"https://sites.google.com/view/xiaocong-li/open-positions\" target=\"_blank\" rel=\"noopener noreferrer\">Robot Learning and Control Laboratory</a> at <a href=\"https://www.eitech.edu.cn/\" target=\"_blank\" rel=\"noopener noreferrer\">Eastern Institute of Technology, Ningbo</a>,\n  I am advised by <a href=\"https://sites.google.com/view/xiaocong-li/about\" target=\"_blank\" rel=\"noopener noreferrer\">Prof.&nbsp;Xiaocong&nbsp;Li</a> and work with\n  <a href=\"https://h-y-zhu.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Dr.&nbsp;Haiyue&nbsp;Zhu</a>&nbsp;of&nbsp;<a href=\"https://www.a-star.edu.sg/\" target=\"_blank\" rel=\"noopener noreferrer\">A*STAR</a>.</span>\n</p> <h6>Research Interests</h6><p class=\"research-vision\">My research combines <strong>robotics, generative models, and control theory</strong> to build <strong>safe, robust robots that generalize across tasks and environments and can be deployed at scale</strong>, enabling precise, contact-rich physical interaction. My interests span <strong>Compositional Robot Learning</strong> (recombining learned skills under new goals and constraints), <strong>Dexterous Manipulation and Contact-Rich Interaction</strong> (learning from human demonstrations how fingers coordinate contact forces to move an object), and <strong>Generative Policies and Closed-Loop Control</strong> (using feedback to revise a motion when an object responds unexpectedly). I am exploring <strong>agentic robotics (ongoing)</strong>. More broadly, I am passionate about research that is both scientifically impactful and intellectually stimulating.</p>",
+    "short_bio": "<h6>About Me</h6> <p>\n  Hi, I'm Haidong <span role=\"img\" aria-label=\"waving hand\">👋</span>!\n  You can call me Andrew. I love robots and am dedicated to integrating them safely and reliably into our lives.\n</p> <p>\n  I am a junior (third-year) undergraduate at the\n  <a href=\"https://www.nottingham.ac.uk/\" target=\"_blank\" rel=\"noopener noreferrer\">University of Nottingham</a>, pursuing a Bachelor of Engineering (Honours) degree.\n  I am currently collaborating with <a href=\"https://engineering.nyu.edu/faculty/hao-su\" target=\"_blank\" rel=\"noopener noreferrer\">Prof. Hao Su</a> at the <a href=\"https://courant.nyu.edu/dynamic/\" target=\"_blank\" rel=\"noopener noreferrer\">Courant Institute</a>, <a href=\"https://www.nyu.edu/\" target=\"_blank\" rel=\"noopener noreferrer\">New York University (NYU)</a> on agentic robotics and dexterous manipulation.\n  Previously, I worked on compositional robot learning at the <a href=\"https://safeai-lab.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">SafeAI Lab</a> at <a href=\"https://www.cmu.edu/\" target=\"_blank\" rel=\"noopener noreferrer\">Carnegie Mellon University (CMU)</a>, advised by <a href=\"https://www.meche.engineering.cmu.edu/directory/bios/zhao-ding.html\" target=\"_blank\" rel=\"noopener noreferrer\">Prof. Ding Zhao</a> and mentored by <a href=\"https://alfredo-pearson.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Heng Zhang</a>.\n  Prior to this, I was a visiting student in the\n  <a href=\"https://www.polyu.edu.hk/fcms/\" target=\"_blank\" rel=\"noopener noreferrer\">Faculty of Computer and Mathematical Sciences</a> at <a href=\"https://www.polyu.edu.hk/tc/\" target=\"_blank\" rel=\"noopener noreferrer\">The Hong Kong Polytechnic University (PolyU)</a>, advised by <a href=\"https://scholar.google.com.hk/citations?user=e8io0fYAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">Prof. Chenguang (Charlie) Yang</a>\n  (IEEE Fellow).\n</p> <p>\n  I spent a wonderful summer at <a href=\"https://hkust.edu.hk/\" target=\"_blank\" rel=\"noopener noreferrer\">The Hong Kong University of Science and Technology (HKUST)</a>, where\n  <a href=\"https://personal.hkust-gz.edu.cn/junma/people-page.html\" target=\"_blank\" rel=\"noopener noreferrer\">Prof.&nbsp;Jun&nbsp;Ma</a> supervised my work in the <a href=\"https://personal.hkust-gz.edu.cn/junma/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">Robot Motion Planning and Control Lab</a>.\n  <span class=\"internship-bio\">As a Research Intern in the\n  <a href=\"https://sites.google.com/view/xiaocong-li/open-positions\" target=\"_blank\" rel=\"noopener noreferrer\">Robot Learning and Control Laboratory</a> at <a href=\"https://www.eitech.edu.cn/\" target=\"_blank\" rel=\"noopener noreferrer\">Eastern Institute of Technology, Ningbo</a>,\n  I am advised by <a href=\"https://sites.google.com/view/xiaocong-li/about\" target=\"_blank\" rel=\"noopener noreferrer\">Prof.&nbsp;Xiaocong&nbsp;Li</a> and work with\n  <a href=\"https://h-y-zhu.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Dr.&nbsp;Haiyue&nbsp;Zhu</a>&nbsp;of&nbsp;<a href=\"https://www.a-star.edu.sg/\" target=\"_blank\" rel=\"noopener noreferrer\">A*STAR</a>.</span>\n</p> <h6>Research Interests</h6><p class=\"research-vision\">My research combines <strong>robotics, generative models, and control theory</strong> to build <strong>safe, robust robots that generalize across tasks and environments and can be deployed at scale</strong>, enabling precise, contact-rich physical interaction. My interests span <strong>Compositional Robot Learning</strong> (recombining learned skills under new goals and constraints), <strong>Dexterous Manipulation and Contact-Rich Interaction</strong> (learning from human demonstrations how fingers coordinate contact forces to move an object), and <strong>Generative Policies and Closed-Loop Control</strong> (using feedback to revise a motion when an object responds unexpectedly). I am exploring <strong>agentic robotics (ongoing)</strong>. More broadly, I am passionate about research that is both scientifically impactful and intellectually stimulating.</p>",
     "education": [
       {
         "name": "The Hong Kong Polytechnic University (PolyU)",
@@ -32,8 +32,22 @@
     ],
     "experience": [
       {
+        "name": "New York University (NYU)",
+        "logo": "/assets/images/badges/NYU.png",
+        "url": "https://www.nyu.edu/",
+        "position": "Visiting Student Intern",
+        "dept": "NYU Courant Institute of Mathematical Sciences",
+        "dept_url": "https://cims.nyu.edu/dynamic/",
+        "lab": "BIRD Lab",
+        "lab_url": "https://haosu-robotics.github.io/",
+        "advisor": "Hao Su",
+        "advisor_url": "https://engineering.nyu.edu/faculty/hao-su",
+        "topics": "Agentic robotics; dexterous manipulation",
+        "date": "Jan. 2027 - Present"
+      },
+      {
         "name": "Carnegie Mellon University (CMU)",
-        "logo": "/assets/images/badges/cmu.png",
+        "logo": "/assets/images/badges/cmu logo.png",
         "url": "https://www.cmu.edu/",
         "position": "Research Intern",
         "dept": "Robotics Institute",
@@ -43,7 +57,7 @@
         "advisor": "Ding Zhao",
         "advisor_url": "https://www.meche.engineering.cmu.edu/directory/bios/zhao-ding.html",
         "topics": "Dexterous manipulation; generative control policy",
-        "date": "Sep. 2026 - Present"
+        "date": "Sep. 2026 - **Dec.** 2026"
       },
       {
         "name": "The Hong Kong Polytechnic University (PolyU)",
@@ -366,30 +380,6 @@
       "selected_order": 3
     },
     {
-      "title": "TA-SmolVLA: Tactile Tokens from Dense Force Fields for Contact-Rich Insertion",
-      "cv_order": 9,
-      "year": 2027,
-      "selected": false,
-      "pub_pre": "Submitted to ",
-      "pub": "IEEE International Conference on Robotics and Automation (ICRA)",
-      "pub_date": "2027",
-      "cover": "/assets/images/covers/ta-smolvla.png",
-      "cover_width": 1003,
-      "cover_height": 456,
-      "abstract": "TA-SmolVLA integrates bilateral dense force-field tactile tokens into vision–language–action learning and connects generated actions to impedance control for more reliable, compliant plug insertion under wrist-camera occlusion.",
-      "authors": [
-        "Xuqi Su",
-        "Yichen Wang",
-        "Mihael Simonic",
-        "Zhenxin Yu",
-        "Chan Zhang",
-        "Xingwei Chen",
-        "Haidong Huang",
-        "Yaohua Zhou",
-        "Xiaocong Li#"
-      ]
-    },
-    {
       "title": "A Ranking-Based Performance Normalization Method for Multi-Objective Robot Trajectory Optimization",
       "cv_order": 8,
       "year": 2027,
@@ -440,31 +430,16 @@
       "pub": "The Fifteenth International Conference on Learning Representations (ICLR)",
       "pub_date": "2027",
       "year": 2027
-    },
-    {
-      "cv_order": 12,
-      "title": "T-FRAME: Tactile Force-aware Representation for Action-conditioned Manipulability Evolution",
-      "authors": [
-        "Xingwei Chen*",
-        "Haidong Huang*",
-        "Xiyuan Li",
-        "Xuqi Su",
-        "Shengjie Qiu",
-        "Tang Chong",
-        "Xiaocong Li#"
-      ],
-      "cover": "/assets/images/covers/T-FRAME.png",
-      "abstract": "T-FRAME combines physics-supervised prediction of action-conditioned contact consequences with uncertainty-aware, video-guided preference learning to train a recurrent tactile policy for reliable, efficient dexterous fastening through repeated contact renewal without online search.",
-      "cover_width": 1681,
-      "cover_height": 528,
-      "selected": false,
-      "pub_pre": "Submitted to ",
-      "pub": "The Fifteenth International Conference on Learning Representations (ICLR)",
-      "pub_date": "2027",
-      "year": 2027
     }
   ],
   "news": [
+    {
+      "year": 2026,
+      "month": "Dec",
+      "month_key": "2026-12",
+      "emoji": "🤖",
+      "title": "I am honored to join the Courant Institute at New York University (NYU) as a research intern, where I will be conducting research on agentic robotics and dexterous manipulation under the supervision of Prof. Hao Su!"
+    },
     {
       "year": 2026,
       "month": "Dec",

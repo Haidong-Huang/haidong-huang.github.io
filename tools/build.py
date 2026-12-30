@@ -137,9 +137,10 @@ def papers_html(papers, prefix, home=True):
 
 def institutions_html(items, prefix, research=False):
     rows = []
-    dimensions = {'polyu logo.webp': (500, 500), 'nottingham.png': (960, 389), 'hkust-new.png': (256, 256), 'eit logo.png': (1821, 1141), 'cmu.png': (256, 256)}
+    dimensions = {'polyu logo.webp': (500, 500), 'nottingham.png': (960, 389), 'hkust-new.png': (256, 256), 'eit logo.png': (1821, 1141), 'cmu logo.png': (600, 600), 'NYU.png': (800, 800)}
     for item in items:
         width, height = dimensions[Path(item['logo']).name]
+        date = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\g<1></strong>', text(item['date']))
         details = []
         if item.get('dept'):
             details.append(f'<p>{link(item["dept"], item.get("dept_url"))}</p>')
@@ -153,7 +154,7 @@ def institutions_html(items, prefix, research=False):
           <div class="institution-logo"><img src="{asset(item['logo'], prefix)}" alt="{text(item['name'])} logo" width="{width}" height="{height}" loading="lazy" decoding="async"></div>
           <div class="institution-copy"><h3>{text(item['position'])}</h3>
           <p class="institution-school">{link(item['name'], item.get('url'))}</p>{''.join(details)}
-          <p class="institution-date">{text(item['date'])}</p></div>
+          <p class="institution-date">{date}</p></div>
         </div></li>''')
     return section('experience' if research else 'education', 'Research Experience' if research else 'Education',
                    '<ol class="experience-list institution-timeline">' + ''.join(rows) + '</ol>', 'timeline-section', label='Experience' if research else 'Education')
